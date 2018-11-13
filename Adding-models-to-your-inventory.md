@@ -27,6 +27,11 @@ Remember that all the path variables in the python script (``gltf_inentory.py``)
 
 You have to ensure that the thumbnails are 300x225 in size. Also there is a function inside the python script that can do this for you. It will scale the images proportionally to 300x225. 
 
+Lastly, add the generated items.js to the index.html
+
+``
+<script src="js/items_gltf.js"></script>``
+
 This is it for now. Soon I will post a screenshot of the GLTF export options to be used in Blender.
 
 Regards,
