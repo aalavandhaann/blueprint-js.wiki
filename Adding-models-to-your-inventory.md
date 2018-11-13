@@ -29,8 +29,7 @@ You have to ensure that the thumbnails are 300x225 in size. Also there is a func
 
 Lastly, add the generated items.js to the index.html
 
-``
-<script src="js/items_gltf.js"></script>``
+``<script src="js/items_gltf.js"></script>``
 
 This is it for now. Soon I will post a screenshot of the GLTF export options to be used in Blender.
 
