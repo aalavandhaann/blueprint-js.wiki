@@ -15,8 +15,8 @@ var blueprint3d = new BP3DJS.BlueprintJS(opts);
 Then events can be added to the member instance ``three``.
 ```
 var three = blueprint3d.three;
-three.addEventListener(BP3DJS.EVENT_ITEM_SELECTED, function(o){//o.item: item reference});
-three.addEventListener(BP3DJS.EVENT_ITEM_UNSELECTED, function(o){//o.item that was unselected});	
+three.addEventListener(BP3DJS.EVENT_ITEM_SELECTED, function(o){//o.item: item reference to furniture in the room});
+three.addEventListener(BP3DJS.EVENT_ITEM_UNSELECTED, function(o){//o.item that was unselected reference to the furniture in the room});	
 three.addEventListener(BP3DJS.EVENT_WALL_CLICKED, (o)=>{//o.item is a wall that has been selected;});
 three.addEventListener(BP3DJS.EVENT_FLOOR_CLICKED, (o)=>{//o.item is a floor that has been selected;});
 three.addEventListener(BP3DJS.EVENT_FPS_EXIT, ()=>{//fps mode exit and automatically enters 3d design mode});
