@@ -14,6 +14,8 @@ The blueprint-js project has some constants that classify a mesh as the type of 
 
 The first thing you have to focus is exporting the model or mesh to gltf format. To do this I recommend Blender and a [gltf exporter](https://github.com/KhronosGroup/glTF-Blender-Exporter). They have there required add-on to export a model from Blender as gltf. However from my experience I found that the Blender Internal render materials does not require any node. So export your mesh as it is. Otherwise if you are planning to use Blender cycles materials then use their nodes. Check out their documentation for more details.
 
+<img align="left" width="auto" height="auto" src="https://github.com/aalavandhaann/blueprint-js/blob/master/images/gltf_options.jpg">
+
 ## Creating items.js
 
 When I first started using the items.js from the original project it was cumbersome to generate if had a lot of items. So I have a short python script that will do this for you. If you navigate inside **models** folder you will find a file ``gltf_inventory.py``. There are some variables inside that are folder paths in which meshes can be found. The whole idea is to have a folder with sub-folders named based on the item type numbers. 
