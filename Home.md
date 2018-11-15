@@ -12,15 +12,15 @@ This is a customizable application built on three.js that allows users to design
 
 1) Create 2D floorplan:
 
-![floorplan](./images/floorplan2d.png)
+![floorplan](https://github.com/aalavandhaann/blueprint-js/blob/master/images/floorplan2d.png)
 
 2) Add items:
 
-![add_items](./images/items.png)
+![add_items](https://github.com/aalavandhaann/blueprint-js/blob/master/images/items.png)
 
 3) Design in 3D:
 
-![3d_design](./images/floorplan3d.png)
+![3d_design](https://github.com/aalavandhaann/blueprint-js/blob/master/images/floorplan3d.png)
 
 ## Developing and Running Locally
 
