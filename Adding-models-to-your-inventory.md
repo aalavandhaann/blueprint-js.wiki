@@ -9,6 +9,7 @@ The blueprint-js project has some constants that classify a mesh as the type of 
 * 1: FloorItem
 * 2: WallItem
 * 3: InWallItem
+* 4: RoofItem (For Ceilings)
 * 7: InWallFloorItem
 * 8: OnFloorItem
 * 9: WallFloorItem
