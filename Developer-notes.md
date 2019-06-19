@@ -21,3 +21,9 @@ three.addEventListener(BP3DJS.EVENT_WALL_CLICKED, (o)=>{//o.item is a wall that 
 three.addEventListener(BP3DJS.EVENT_FLOOR_CLICKED, (o)=>{//o.item is a floor that has been selected;});
 three.addEventListener(BP3DJS.EVENT_FPS_EXIT, ()=>{//fps mode exit and automatically enters 3d design mode});
 ```
+# Events to handle Corners, Walls, Rooms
+
+## Corners: Are the foundations of a room plan. The corners define the 
+
+
+
